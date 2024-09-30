@@ -20,14 +20,11 @@
     <div class="flex justify-end space-x-4 mt-6 pt-4 border-t border-gray-200">
       <RouterLink 
         :to="{ name: 'edit-book', params: { id: book.id } }" 
-        class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition duration-300"
-      >
+        class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition duration-300">
         편집
       </RouterLink>
-      <button 
-        @click="showDeleteConfirm = true"
-        class="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition duration-300"
-      >
+      <button @click="showDeleteConfirm = true"
+        class="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition duration-300">
         삭제
       </button>
     </div>
