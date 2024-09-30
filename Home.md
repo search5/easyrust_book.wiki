@@ -2,4 +2,4 @@
 
 프런트엔드 프로그램의 Vue 파일에 들어가는 템플릿 코드는 여기에 있는 내용을 복사해서 쓰시면 됩니다.
 
-[Template Code](Template Code)
+[Template Code 바로가기](Template-Code)
