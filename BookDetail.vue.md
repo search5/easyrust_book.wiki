@@ -37,14 +37,12 @@
         <div class="flex justify-end space-x-3">
           <button 
             @click="showDeleteConfirm = false"
-            class="px-4 py-2 bg-gray-300 text-gray-800 rounded hover:bg-gray-400 transition duration-300"
-          >
+            class="px-4 py-2 bg-gray-300 text-gray-800 rounded hover:bg-gray-400 transition duration-300">
             취소
           </button>
           <button 
             @click="deleteBook"
-            class="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition duration-300"
-          >
+            class="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600 transition duration-300">
             삭제
           </button>
         </div>
